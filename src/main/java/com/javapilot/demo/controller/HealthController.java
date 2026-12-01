@@ -15,7 +15,6 @@ public class HealthController {
         System.out.println("进入健康检查");
         List list=new ArrayList<>();
         //test1
-        list.add(1);
         list.add(2);
         return Map.of("status", "UP", "service", "javapilot-demo1");
     }
